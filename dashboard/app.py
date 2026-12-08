@@ -8,8 +8,7 @@ import os
 st.set_page_config(page_title="Ambon Music Intelligence", layout="wide")
 st.title("🎵 Ambon Music Intelligence")
 
-db_path = "ambon-music-intelligence/data/processed/ambon_music.db"
-
+db_path = "data/processed/ambon_music.db"
 if os.path.exists(db_path):
     con = sqlite3.connect(db_path)
     df = pd.read_sql("SELECT * FROM lagu", con)
